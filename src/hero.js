@@ -358,6 +358,10 @@ export function initHero({ seasons, springPlaceholder, videos = [], onSeason }) 
 
   new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (!visible) vids.forEach((v) => v && v.pause()); else syncVideos(); }).observe(hero);
   syncVideos();
+  // Разблокировка автоплея на iOS (если включён режим энергосбережения) по первому касанию
+  const unlock = () => { syncVideos(); };
+  window.addEventListener('touchstart', unlock, { once: true, passive: true });
+  window.addEventListener('pointerdown', unlock, { once: true, passive: true });
 
   if (matchMedia('(hover: hover)').matches) {
     window.addEventListener('pointermove', (e) => {

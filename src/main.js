@@ -160,10 +160,10 @@ gsap.timeline({ onComplete: () => { loader.remove(); } })
     hero.start();
     $('.dock').classList.add('on');
   }, '-=0.6')
-  .from('.hero__media', { scale: 1.25, duration: 2.4, ease: 'expo.out' }, '-=1.0')
-  .from('.hero__title .line > span', { yPercent: 115, duration: 1.4, stagger: 0.12, ease: 'expo.out' }, '-=2.1')
-  .from('.hero .reveal-up', { y: 30, opacity: 0, duration: 1.1, stagger: 0.1, ease: 'power3.out' }, '-=1.4')
-  .fromTo('.header', { yPercent: -100, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 1, ease: 'power3.out', clearProps: 'transform,opacity' }, '-=1.2');
+  .from('.hero__media', { scale: 1.18, duration: 2.2, ease: 'expo.out' }, '-=1.0')
+  .from('.hero__title .line > span', { yPercent: 115, duration: 1.3, stagger: 0.1, ease: 'expo.out' }, '-=1.9')
+  .from('.hero .reveal-up', { y: 24, opacity: 0, duration: 1.1, stagger: 0.1, ease: 'power3.out' }, '-=1.5')
+  .fromTo('.header', { yPercent: -100, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 1, ease: 'power3.out', clearProps: 'transform,opacity' }, '-=1.3');
 
 /* ---------------- header ---------------- */
 const header = $('.header');
@@ -190,7 +190,7 @@ burger.addEventListener('click', () => {
 });
 
 /* ---------------- hero scroll-out ---------------- */
-gsap.to('.hero__content, .seasons', { yPercent: -18, opacity: 0, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom 30%', scrub: true } });
+gsap.to('.hero__head, .seasons, .hero__scroll', { yPercent: -18, opacity: 0, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom 30%', scrub: true } });
 gsap.to('.hero__media', { yPercent: 18, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
 
 /* ---------------- line reveals ---------------- */
@@ -357,16 +357,17 @@ gsap.from('.kc', { opacity: 0, y: 30, duration: 0.9, stagger: 0.07, ease: 'power
 const grid = document.createElement('div');
 grid.className = 'hood-grid';
 document.body.appendChild(grid);
-const hoodBtn = $('.dock__hood');
+const hoodBtns = $$('.hood-toggle');
 let hoodSeen = false;
-hoodBtn.addEventListener('click', () => {
+const toggleHood = (fromQr = false) => {
   const on = !html.classList.contains('hood-on');
   html.classList.toggle('hood-on', on);
-  hoodBtn.setAttribute('aria-pressed', String(on));
-  hoodBtn.style.animation = 'none';
-  if (on && !hoodSeen) { hoodSeen = true; toast('<b>Под капотом:</b> у каждого блока видно, какую задачу бизнеса он решает'); }
+  hoodBtns.forEach((b) => { b.setAttribute('aria-pressed', String(on)); b.style.animation = 'none'; });
+  if (fromQr) closeQR();
+  else if (on && !hoodSeen) { hoodSeen = true; toast('<b>Под капотом:</b> у каждого блока видно, какую задачу бизнеса он решает'); }
   ScrollTrigger.refresh();
-});
+};
+hoodBtns.forEach((b) => b.addEventListener('click', () => toggleHood(!!b.closest('.qr'))));
 
 /* ---------------- QR ---------------- */
 const qr = $('.qr');
