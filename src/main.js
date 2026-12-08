@@ -385,20 +385,8 @@ $('.qr__close', qr).addEventListener('click', closeQR);
 qr.addEventListener('click', (e) => { if (e.target === qr) closeQR(); });
 window.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeQR(); closeLead(); closeMenu(); } });
 
-/* ---------------- cursor + magnetic ---------------- */
+/* ---------------- magnetic ---------------- */
 if (fine && !reduce) {
-  const cur = $('.cursor'), dot = $('.cursor__dot'), ring = $('.cursor__ring'), label = $('.cursor__label');
-  const dx = gsap.quickTo(dot, 'x', { duration: 0.1 }), dy = gsap.quickTo(dot, 'y', { duration: 0.1 });
-  const rx = gsap.quickTo(ring, 'x', { duration: 0.45, ease: 'power3' }), ry = gsap.quickTo(ring, 'y', { duration: 0.45, ease: 'power3' });
-  window.addEventListener('pointermove', (e) => { cur.classList.add('is-on'); dx(e.clientX); dy(e.clientY); rx(e.clientX); ry(e.clientY); });
-  document.addEventListener('pointerleave', () => cur.classList.remove('is-on'));
-  document.addEventListener('pointerover', (e) => {
-    const ba = e.target.closest('[data-ba]');
-    const link = e.target.closest('a, button, label, input');
-    cur.classList.toggle('is-big', !!ba);
-    label.textContent = ba ? 'Тяни' : '';
-    cur.classList.toggle('is-link', !ba && !!link);
-  });
   $$('[data-magnetic]').forEach((el) => {
     const xTo = gsap.quickTo(el, 'x', { duration: 0.6, ease: 'elastic.out(1, 0.4)' });
     const yTo = gsap.quickTo(el, 'y', { duration: 0.6, ease: 'elastic.out(1, 0.4)' });
