@@ -385,8 +385,28 @@ $('.qr__close', qr).addEventListener('click', closeQR);
 qr.addEventListener('click', (e) => { if (e.target === qr) closeQR(); });
 window.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeQR(); closeLead(); closeMenu(); } });
 
-/* ---------------- magnetic ---------------- */
+/* ---------------- cursor + magnetic ---------------- */
 if (fine && !reduce) {
+  html.classList.add('has-cursor');
+  const cur = $('.cursor'), dot = $('.cursor__dot'), ring = $('.cursor__ring'), label = $('.cursor__label');
+  const dx = gsap.quickTo(dot, 'x', { duration: 0.04 }), dy = gsap.quickTo(dot, 'y', { duration: 0.04 });
+  const rx = gsap.quickTo(ring, 'x', { duration: 0.35, ease: 'power3' }), ry = gsap.quickTo(ring, 'y', { duration: 0.35, ease: 'power3' });
+  window.addEventListener('pointermove', (e) => {
+    if (e.pointerType !== 'mouse') { html.classList.remove('has-cursor'); cur.classList.remove('is-on'); return; }
+    html.classList.add('has-cursor');
+    cur.classList.add('is-on');
+    dx(e.clientX); dy(e.clientY); rx(e.clientX); ry(e.clientY);
+  });
+  document.addEventListener('pointerleave', () => cur.classList.remove('is-on'));
+  document.addEventListener('pointerover', (e) => {
+    const ba = e.target.closest('[data-ba]');
+    const link = e.target.closest('a, button, label, input');
+    const lightBg = e.target.closest('.kiriw, .qr__card, .btn--light');
+    cur.classList.toggle('is-big', !!ba);
+    label.textContent = ba ? 'Тяни' : '';
+    cur.classList.toggle('is-link', !ba && !!link);
+    cur.classList.toggle('is-dark', !ba && !!lightBg);
+  });
   $$('[data-magnetic]').forEach((el) => {
     const xTo = gsap.quickTo(el, 'x', { duration: 0.6, ease: 'elastic.out(1, 0.4)' });
     const yTo = gsap.quickTo(el, 'y', { duration: 0.6, ease: 'elastic.out(1, 0.4)' });
