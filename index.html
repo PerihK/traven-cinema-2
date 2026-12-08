@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>ТРАВЕНЬ — сады, которые не засыпают · Ландшафтное бюро и питомник, Урал</title>
+  <meta name="description" content="Ландшафтное бюро и собственный питомник на Урале. Проектируем, сажаем и ведём сады, которые красивы 12 месяцев в году. Концепт-сайт от KIRIW." />
+  <meta name="theme-color" content="#0b100c" />
+  <meta property="og:title" content="ТРАВЕНЬ — сады, которые не засыпают" />
+  <meta property="og:description" content="Концепт-сайт ландшафтного бюро и питомника. Сделано KIRIW." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://perihk.github.io/traven-cinema-2/" />
+  <meta property="og:image" content="https://perihk.github.io/traven-cinema-2/img/og.jpg" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="preload" as="image" href="img/seasons/winter-1280.webp" fetchpriority="high" />
+  <script type="module" crossorigin src="./assets/index-e-51z7_Z.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-JJZjQ6nX.css">
+</head>
+<body class="is-loading">
+  <!-- ============ LOADER ============ -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <svg class="loader__sprig" viewBox="0 0 60 120" fill="none">
+        <path class="stem" d="M30 118 C30 90 29 60 31 4" />
+        <path class="leaf l1" d="M30 92 C18 88 10 78 9 66 C21 68 29 78 30 92Z" />
+        <path class="leaf l2" d="M30 74 C42 70 50 60 51 48 C39 50 31 60 30 74Z" />
+        <path class="leaf l3" d="M31 54 C20 50 13 41 12 30 C23 32 30 41 31 54Z" />
+        <path class="leaf l4" d="M31 36 C41 33 47 25 48 15 C38 17 32 25 31 36Z" />
+      </svg>
+      <div class="loader__word"><span>Т</span><span>Р</span><span>А</span><span>В</span><span>Е</span><span>Н</span><span>Ь</span></div>
+      <div class="loader__meta"><span>Ландшафтное бюро · питомник</span><span class="loader__count">00</span></div>
+    </div>
+    <div class="loader__curtain"></div>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><div class="cursor__dot"></div><div class="cursor__ring"><span class="cursor__label"></span></div></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <a href="#top" class="logo" aria-label="ТРАВЕНЬ — на главную">
+      <svg viewBox="0 0 24 40" class="logo__mark" fill="none"><path d="M12 39 V2 M12 30 C6 28 3 23 3 17 C9 18 12 23 12 30Z M12 22 C18 20 21 15 21 9 C15 10 12 15 12 22Z"/></svg>
+      <span class="logo__word">ТРАВЕНЬ</span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#works" data-magnetic>Сады</a>
+      <a href="#nursery" data-magnetic>Питомник</a>
+      <a href="#calc" data-magnetic>Стоимость</a>
+      <a href="#process" data-magnetic>Процесс</a>
+    </nav>
+    <a href="#calc" class="btn btn--small btn--light header__cta" data-magnetic>Обсудить сад</a>
+    <button class="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <div class="menu" aria-hidden="true">
+    <nav class="menu__nav">
+      <a href="#works"><small>01</small>Сады</a>
+      <a href="#nursery"><small>02</small>Питомник</a>
+      <a href="#calc"><small>03</small>Стоимость</a>
+      <a href="#process"><small>04</small>Процесс</a>
+      <a href="#kiriw"><small>05</small>Кто сделал сайт</a>
+    </nav>
+    <p class="menu__foot">Екатеринбург · питомник на Берёзовском тракте</p>
+  </div>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero" data-section="hero">
+      <div class="hero__media">
+        <img class="hero__fallback" src="img/seasons/winter-1280.webp" alt="Сад бюро ТРАВЕНЬ зимой: дом, лиственница и злаки над снегом" />
+        <canvas class="hero__gl" aria-hidden="true"></canvas>
+        <canvas class="hero__fx" aria-hidden="true"></canvas>
+      </div>
+      <div class="hero__shade"></div>
+
+      <div class="hero__head">
+        <p class="eyebrow reveal-up">Ландшафтное бюро и питомник · Урал</p>
+        <h1 class="hero__title">
+          <span class="line"><span>Сады, которые <em>не&nbsp;засыпают</em></span></span>
+        </h1>
+      </div>
+
+      <div class="seasons reveal-up" role="tablist" aria-label="Сезон">
+        <p class="seasons__cap"><b>Один сад — четыре сезона.</b> <span class="seasons__note">Графика ветвей, злаки над снегом, тёплый свет окон.</span></p>
+        <div class="seasons__row">
+          <button class="season is-active" data-season="winter" role="tab"><i class="season__bar"></i><span class="season__t">−27°</span><span class="season__n">Зима</span></button>
+          <button class="season" data-season="spring" role="tab"><i class="season__bar"></i><span class="season__t">+9°</span><span class="season__n">Весна</span></button>
+          <button class="season" data-season="summer" role="tab"><i class="season__bar"></i><span class="season__t">+24°</span><span class="season__n">Лето</span></button>
+          <button class="season" data-season="autumn" role="tab"><i class="season__bar"></i><span class="season__t">+6°</span><span class="season__n">Осень</span></button>
+        </div>
+      </div>
+
+      <a href="#manifest" class="hero__scroll" aria-label="Листать ниже"><i></i></a>
+
+      <aside class="hood" data-n="01">
+        <b>Первый экран</b>
+        <p><em>Задача:</em> за 3 секунды показать, что бюро — премиум, и снять главное возражение уральского клиента: «зимой сад — это голая земля».</p>
+        <p><em>Решение:</em> один и тот же сад в 4 сезонах с живым переходом (WebGL) и погодой. Сезон по умолчанию — текущий месяц.</p>
+      </aside>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Проектирование</span><i class="m-star"></i><span>Крупномеры до 8 м</span><i class="m-star"></i><span>Собственный питомник 38 га</span><i class="m-star"></i><span>Автополив и свет</span><i class="m-star"></i><span>Гарантия приживаемости 2 года</span><i class="m-star"></i><span>Уход круглый год</span><i class="m-star"></i>
+        <span>Проектирование</span><i class="m-star"></i><span>Крупномеры до 8 м</span><i class="m-star"></i><span>Собственный питомник 38 га</span><i class="m-star"></i><span>Автополив и свет</span><i class="m-star"></i><span>Гарантия приживаемости 2 года</span><i class="m-star"></i><span>Уход круглый год</span><i class="m-star"></i>
+      </div>
+    </div>
+
+    <!-- ============ MANIFEST ============ -->
+    <section class="manifest" id="manifest" data-section="manifest">
+      <div class="manifest__bg"><img src="img/atmo/forest-1600.webp" srcset="img/atmo/forest-800.webp 800w, img/atmo/forest-1600.webp 1600w" sizes="100vw" alt="" loading="lazy" /></div>
+      <div class="manifest__inner">
+        <p class="eyebrow">Манифест</p>
+        <p class="manifest__text" data-words>Мы не сажаем растения. Мы сажаем время. Сад на Урале — это расчёт на десятилетия: свет, почва, ветер, снеговая нагрузка и минус тридцать пять в январе. Поэтому мы растим всё сами — и ни одно растение не уезжает к вам, пока не переживёт у нас три зимы.</p>
+        <div class="manifest__sign"><span class="sig">Анна и Глеб Травины</span><small>основатели бюро</small></div>
+      </div>
+      <aside class="hood" data-n="02">
+        <b>Манифест</b>
+        <p><em>Задача:</em> отстроиться от «озеленителей с Авито» и объяснить, почему дороже.</p>
+        <p><em>Решение:</em> история основателей + конкретный аргумент (3 зимы в питомнике). Текст проявляется по мере скролла — его дочитывают.</p>
+      </aside>
+    </section>
+
+    <!-- ============ NUMBERS ============ -->
+    <section class="numbers" data-section="numbers">
+      <div class="numbers__grid">
+        <div class="num"><b data-count="14">0</b><span>лет на&nbsp;Урале</span></div>
+        <div class="num"><b data-count="214">0</b><span>садов под&nbsp;ключ</span></div>
+        <div class="num"><b data-count="38">0</b><span>гектаров питомника</span></div>
+        <div class="num"><b data-count="1260" data-fmt="space">0</b><span>сортов в&nbsp;наличии</span></div>
+        <div class="num"><b data-count="97" data-suffix="%">0</b><span>приживаемость с&nbsp;гарантией</span></div>
+      </div>
+    </section>
+
+    <!-- ============ WORKS ============ -->
+    <section class="works" id="works" data-section="works">
+      <div class="works__head">
+        <p class="eyebrow">Избранные сады · 2023–2026</p>
+        <h2 class="h2"><span class="line"><span>Было — стало.</span></span><span class="line"><span><em>Потяните</em> и сравните.</span></span></h2>
+      </div>
+      <div class="works__pin">
+        <div class="works__track">
+          <article class="case" data-case="p1">
+            <div class="ba" data-ba>
+              <img class="ba__after" src="img/projects/p1-after-1280.webp" srcset="img/projects/p1-after-720.webp 720w, img/projects/p1-after-1280.webp 1280w" sizes="(min-width:960px) 62vw, 92vw" alt="Дом у Исети: сад после реализации" loading="lazy" />
+              <div class="ba__before"><img src="img/projects/p1-before-1280.webp" srcset="img/projects/p1-before-720.webp 720w, img/projects/p1-before-1280.webp 1280w" sizes="(min-width:960px) 62vw, 92vw" alt="Дом у Исети: участок до начала работ" loading="lazy" /></div>
+              <div class="ba__handle"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg></span></div>
+              <span class="ba__tag ba__tag--l">Было</span><span class="ba__tag ba__tag--r">Стало</span>
+            </div>
+            <div class="case__info">
+              <span class="case__n">01</span>
+              <h3>Дом у Исети</h3>
+              <ul><li>Арамиль</li><li>18 соток</li><li>2 сезона</li><li>Природный сад</li></ul>
+              <p>Луг из злаков стекает к реке, настил из лиственницы, 11 крупномеров из нашего питомника.</p>
+            </div>
+          </article>
+          <article class="case" data-case="p2">
+            <div class="ba" data-ba>
+              <img class="ba__after" src="img/projects/p2-after-1280.webp" srcset="img/projects/p2-after-720.webp 720w, img/projects/p2-after-1280.webp 1280w" sizes="(min-width:960px) 62vw, 92vw" alt="Каменный сад: результат" loading="lazy" />
+              <div class="ba__before"><img src="img/projects/p2-before-1280.webp" srcset="img/projects/p2-before-720.webp 720w, img/projects/p2-before-1280.webp 1280w" sizes="(min-width:960px) 62vw, 92vw" alt="Каменный сад: участок до" loading="lazy" /></div>
+              <div class="ba__handle"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg></span></div>
+              <span class="ba__tag ba__tag--l">Было</span><span class="ba__tag ba__tag--r">Стало</span>
+            </div>
+            <div class="case__info">
+              <span class="case__n">02</span>
+              <h3>Каменный сад</h3>
+              <ul><li>Шарташ</li><li>9 соток</li><li>1 сезон</li><li>Японский стиль</li></ul>
+              <p>42 тонны уральского гранита, горные сосны и сухой ручей, который весной принимает талую воду.</p>
+            </div>
+          </article>
+          <article class="case" data-case="p3">
+            <div class="ba" data-ba>
+              <img class="ba__after" src="img/projects/p3-after-1280.webp" srcset="img/projects/p3-after-720.webp 720w, img/projects/p3-after-1280.webp 1280w" sizes="(min-width:960px) 62vw, 92vw" alt="Терраса над городом: сад на крыше" loading="lazy" />
+              <div class="ba__before"><img src="img/projects/p3-before-1280.webp" srcset="img/projects/p3-before-720.webp 720w, img/projects/p3-before-1280.webp 1280w" sizes="(min-width:960px) 62vw, 92vw" alt="Терраса над городом: голая кровля" loading="lazy" /></div>
+              <div class="ba__handle"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg></span></div>
+              <span class="ba__tag ba__tag--l">Было</span><span class="ba__tag ba__tag--r">Стало</span>
+            </div>
+            <div class="case__info">
+              <span class="case__n">03</span>
+              <h3>Терраса над городом</h3>
+              <ul><li>Екатеринбург</li><li>160 м²</li><li>23-й этаж</li><li>Сад на крыше</li></ul>
+              <p>Берёзы в кортеновых кашпо, расчёт ветровой нагрузки и автополив, который сам уходит в зиму.</p>
+            </div>
+          </article>
+          <article class="case" data-case="p4">
+            <div class="ba" data-ba>
+              <img class="ba__after" src="img/projects/p4-after-1280.webp" srcset="img/projects/p4-after-720.webp 720w, img/projects/p4-after-1280.webp 1280w" sizes="(min-width:960px) 62vw, 92vw" alt="Усадьба на Таватуе: пруд и берёзовая роща" loading="lazy" />
+              <div class="ba__before"><img src="img/projects/p4-before-1280.webp" srcset="img/projects/p4-before-720.webp 720w, img/projects/p4-before-1280.webp 1280w" sizes="(min-width:960px) 62vw, 92vw" alt="Усадьба на Таватуе: участок до работ" loading="lazy" /></div>
+              <div class="ba__handle"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg></span></div>
+              <span class="ba__tag ba__tag--l">Было</span><span class="ba__tag ba__tag--r">Стало</span>
+            </div>
+            <div class="case__info">
+              <span class="case__n">04</span>
+              <h3>Усадьба на Таватуе</h3>
+              <ul><li>Таватуй</li><li>1,2 га</li><li>3 сезона</li><li>Пейзажный парк</li></ul>
+              <p>Естественный пруд с пирсом, сохранённая берёзовая роща и миксбордеры длиной 140 метров.</p>
+            </div>
+          </article>
+          <div class="case case--end">
+            <p class="eyebrow">Ещё 210 садов</p>
+            <h3>Ваш участок <em>может быть следующим</em></h3>
+            <a href="#calc" class="btn btn--light" data-magnetic><span>Рассчитать стоимость</span><i class="arr">→</i></a>
+          </div>
+        </div>
+      </div>
+      <aside class="hood" data-n="03">
+        <b>Портфолио «было / стало»</b>
+        <p><em>Задача:</em> клиент не умеет читать чертежи и не верит рендерам. Ему нужно увидеть превращение.</p>
+        <p><em>Решение:</em> слайдер до/после на реальных фото объектов. Горизонтальный скролл на десктопе, свайп на телефоне. Новый объект добавляется из админки за 5 минут.</p>
+      </aside>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="services" data-section="services">
+      <div class="services__head">
+        <p class="eyebrow">Что мы делаем</p>
+        <h2 class="h2"><span class="line"><span>От первой линии</span></span><span class="line"><span>до <em>двадцатой зимы</em></span></span></h2>
+      </div>
+      <div class="services__list">
+        <div class="srv" data-img="img/atmo/plan-800.webp"><span class="srv__n">01</span><h3>Проектирование</h3><p>Концепция, 3D, дендроплан, рабочая документация и смета до рубля.</p><span class="srv__p">от 450 ₽/м²</span></div>
+        <div class="srv" data-img="img/atmo/hands-800.webp"><span class="srv__n">02</span><h3>Озеленение под ключ</h3><p>Посадка из собственного питомника, крупномеры до 8 метров, газоны.</p><span class="srv__p">от 1,2 млн ₽</span></div>
+        <div class="srv" data-img="img/atmo/night-800.webp"><span class="srv__n">03</span><h3>Свет и автополив</h3><p>Ландшафтное освещение и полив, которые сами уходят в зиму.</p><span class="srv__p">от 280 000 ₽</span></div>
+        <div class="srv" data-img="img/atmo/stone-800.webp"><span class="srv__n">04</span><h3>Камень и мощение</h3><p>Уральский гранит, кортен, настилы из лиственницы, сухие ручьи.</p><span class="srv__p">от 6 500 ₽/м²</span></div>
+        <div class="srv" data-img="img/atmo/macro-800.webp"><span class="srv__n">05</span><h3>Сервис круглый год</h3><p>Обрезка, подкормки, укрытие на зиму и весенний запуск сада.</p><span class="srv__p">от 18 000 ₽/мес</span></div>
+        <div class="srv__float" aria-hidden="true"><img alt="" /></div>
+      </div>
+    </section>
+
+    <!-- ============ NURSERY ============ -->
+    <section class="nursery" id="nursery" data-section="nursery">
+      <div class="nursery__hero">
+        <img src="img/atmo/nursery-1600.webp" srcset="img/atmo/nursery-800.webp 800w, img/atmo/nursery-1600.webp 1600w" sizes="100vw" alt="Питомник ТРАВЕНЬ на рассвете: ряды хвойных в контейнерах" loading="lazy" />
+        <div class="nursery__over">
+          <p class="eyebrow">Питомник онлайн</p>
+          <h2 class="h2"><span class="line"><span>1 260 сортов.</span></span><span class="line"><span><em>Остатки — вживую.</em></span></span></h2>
+          <p class="nursery__lead">Наличие обновляется из складской системы каждые 15&nbsp;минут. Для ландшафтных компаний — оптовые цены и выгрузка прайса в&nbsp;один клик.</p>
+        </div>
+      </div>
+
+      <div class="shop">
+        <div class="shop__bar">
+          <div class="chips" role="tablist" aria-label="Категории"></div>
+          <div class="mode" role="group" aria-label="Тип цен">
+            <button class="mode__b is-active" data-mode="retail">Розница</button>
+            <button class="mode__b" data-mode="opt">Опт <small>−30%</small></button>
+            <i class="mode__pill"></i>
+          </div>
+        </div>
+        <div class="shop__sync"><i class="live"></i><span>Синхронизировано с МойСклад · <b class="sync-ago">только что</b></span><button class="link price-dl" type="button">Скачать прайс .csv ↓</button></div>
+        <div class="grid" aria-live="polite"></div>
+      </div>
+
+      <div class="cartbar" aria-live="polite">
+        <div class="cartbar__info"><b class="cartbar__count">0 позиций</b><span class="cartbar__sum">0 ₽</span></div>
+        <button class="btn btn--light btn--small cartbar__go" type="button">Оформить заявку</button>
+      </div>
+      <div class="toast" role="status"></div>
+
+      <aside class="hood" data-n="04">
+        <b>Каталог с живыми остатками</b>
+        <p><em>Задача:</em> менеджер 40 раз в день отвечает «а есть Смарагд 1,5 м?», прайс в Excel всегда устаревший, оптовикам шлют PDF вручную.</p>
+        <p><em>Решение:</em> каталог тянет остатки и цены из 1С / МойСклад / Google Таблицы. Переключатель «Опт» показывает оптовые цены и минимальные партии. Прайс собирается сам.</p>
+      </aside>
+    </section>
+
+    <!-- ============ CALC ============ -->
+    <section class="calc" id="calc" data-section="calc">
+      <div class="calc__head">
+        <p class="eyebrow">Стоимость за 30 секунд</p>
+        <h2 class="h2"><span class="line"><span>Сколько стоит</span></span><span class="line"><span><em>ваш сад?</em></span></span></h2>
+      </div>
+      <div class="calc__body">
+        <form class="calc__form" autocomplete="off">
+          <fieldset class="q">
+            <legend><span>01</span> Площадь участка</legend>
+            <div class="range">
+              <output class="range__out"><b>12</b> соток</output>
+              <input type="range" name="area" min="3" max="100" value="12" step="1" aria-label="Площадь в сотках" />
+              <div class="range__scale"><span>3</span><span>25</span><span>50</span><span>100</span></div>
+            </div>
+          </fieldset>
+          <fieldset class="q">
+            <legend><span>02</span> Характер сада</legend>
+            <div class="styles">
+              <label class="style"><input type="radio" name="style" value="nature" checked /><img src="img/projects/p1-after-480.webp" alt="" loading="lazy" /><span>Природный</span></label>
+              <label class="style"><input type="radio" name="style" value="modern" /><img src="img/projects/p3-after-480.webp" alt="" loading="lazy" /><span>Современный</span></label>
+              <label class="style"><input type="radio" name="style" value="japan" /><img src="img/projects/p2-after-480.webp" alt="" loading="lazy" /><span>Японский</span></label>
+              <label class="style"><input type="radio" name="style" value="park" /><img src="img/projects/p4-after-480.webp" alt="" loading="lazy" /><span>Пейзажный парк</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="q">
+            <legend><span>03</span> Что нужно</legend>
+            <div class="opts">
+              <label class="opt"><input type="checkbox" name="w" value="project" checked /><span>Проект</span></label>
+              <label class="opt"><input type="checkbox" name="w" value="plants" checked /><span>Озеленение</span></label>
+              <label class="opt"><input type="checkbox" name="w" value="big" /><span>Крупномеры</span></label>
+              <label class="opt"><input type="checkbox" name="w" value="lawn" /><span>Газон</span></label>
+              <label class="opt"><input type="checkbox" name="w" value="water" /><span>Автополив</span></label>
+              <label class="opt"><input type="checkbox" name="w" value="light" /><span>Освещение</span></label>
+              <label class="opt"><input type="checkbox" name="w" value="stone" /><span>Мощение</span></label>
+              <label class="opt"><input type="checkbox" name="w" value="pond" /><span>Водоём</span></label>
+              <label class="opt"><input type="checkbox" name="w" value="care" /><span>Уход</span></label>
+            </div>
+          </fieldset>
+        </form>
+
+        <div class="estimate">
+          <div class="estimate__card">
+            <p class="eyebrow">Предварительная оценка</p>
+            <div class="estimate__sum"><span class="est-from">0</span><i>—</i><span class="est-to">0</span><small>млн ₽</small></div>
+            <ul class="estimate__meta">
+              <li><span>Проект</span><b class="est-project">3 недели</b></li>
+              <li><span>Реализация</span><b class="est-build">1 сезон</b></li>
+              <li><span>Растений из питомника</span><b class="est-plants">~120</b></li>
+            </ul>
+            <div class="estimate__bar"><i></i></div>
+            <form class="lead" autocomplete="on">
+              <input name="name" placeholder="Имя" aria-label="Имя" required />
+              <input name="phone" placeholder="Телефон или @telegram" aria-label="Телефон или Telegram" required />
+              <button class="btn btn--light" type="submit" data-magnetic><span>Получить точную смету</span><i class="arr">→</i></button>
+            </form>
+            <p class="estimate__fine">Демо: заявка не отправляется, а показывает, как она придёт владельцу.</p>
+          </div>
+        </div>
+      </div>
+      <aside class="hood" data-n="05">
+        <b>Квиз-калькулятор</b>
+        <p><em>Задача:</em> «Сколько стоит сад?» — первый вопрос каждого лида. Без цифры человек уходит к тому, кто её назвал.</p>
+        <p><em>Решение:</em> вилка цены в реальном времени по вашим расценкам. Заявка приходит уже квалифицированной: площадь, стиль, бюджет, работы, источник — прямо в Telegram или amoCRM.</p>
+      </aside>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="process" id="process" data-section="process">
+      <div class="process__head">
+        <p class="eyebrow">Процесс</p>
+        <h2 class="h2"><span class="line"><span>Пять шагов</span></span><span class="line"><span>от участка <em>до сада</em></span></span></h2>
+      </div>
+      <ol class="steps">
+        <li class="step"><span class="step__n">01</span><div><h3>Выезд и замеры</h3><p>Геоподоснова, анализ почвы, света и ветра. Разговор о том, как вы живёте.</p></div><span class="step__t">1 день</span></li>
+        <li class="step"><span class="step__n">02</span><div><h3>Концепция и 3D</h3><p>Две-три идеи, планировка, видовые точки. Видите сад во все сезоны.</p></div><span class="step__t">2–3 недели</span></li>
+        <li class="step"><span class="step__n">03</span><div><h3>Рабочий проект и смета</h3><p>Дендроплан, разбивочный чертёж, ведомости. Фиксированная цена.</p></div><span class="step__t">3 недели</span></li>
+        <li class="step"><span class="step__n">04</span><div><h3>Посадка из питомника</h3><p>Растения уже акклиматизированы. Крупномеры едут с комом и паспортом.</p></div><span class="step__t">1–2 сезона</span></li>
+        <li class="step"><span class="step__n">05</span><div><h3>Гарантия и сервис</h3><p>Два года гарантии приживаемости. Уход, укрытие, весенний запуск.</p></div><span class="step__t">всегда</span></li>
+      </ol>
+      <div class="process__line" aria-hidden="true"><i></i></div>
+    </section>
+
+    <!-- ============ VOICE ============ -->
+    <section class="voice" data-section="voice">
+      <div class="voice__bg"><img src="img/atmo/night-1600.webp" srcset="img/atmo/night-800.webp 800w, img/atmo/night-1600.webp 1600w" sizes="100vw" alt="" loading="lazy" /></div>
+      <blockquote class="voice__q">
+        <p data-words>«Зимой сад оказался красивее, чем летом. Я честно не думал, что так бывает на&nbsp;Урале.»</p>
+        <footer><b>Андрей К.</b><span>Усадьба на Таватуе, 2025</span></footer>
+      </blockquote>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta" data-section="cta">
+      <p class="eyebrow">Сезон 2027</p>
+      <h2 class="cta__title"><span class="line"><span>Начните сад</span></span><span class="line"><span><em>этой зимой</em></span></span></h2>
+      <p class="cta__lead">Проект делается зимой — весной вы первыми в очереди на посадку. Лучшие крупномеры бронируются до марта.</p>
+      <a href="#calc" class="btn btn--light btn--big" data-magnetic><span>Обсудить проект</span><i class="arr">→</i></a>
+    </section>
+
+    <footer class="foot">
+      <div class="foot__logo">ТРАВЕНЬ</div>
+      <div class="foot__cols">
+        <div><small>Бюро</small><p>Екатеринбург,<br />ул. Вымышленная, 12</p></div>
+        <div><small>Питомник</small><p>Берёзовский тракт,<br />12-й км</p></div>
+        <div><small>Сезон</small><p>Пн–Сб 9:00–20:00<br />Зимой — по записи</p></div>
+      </div>
+      <p class="foot__fine">ТРАВЕНЬ — вымышленный бренд. Проекты, отзывы и цифры на этом сайте придуманы для демонстрации.</p>
+    </footer>
+
+    <!-- ============ KIRIW ============ -->
+    <section class="kiriw" id="kiriw" data-section="kiriw">
+      <div class="kiriw__inner">
+        <p class="eyebrow">Кто сделал этот сайт</p>
+        <h2 class="kiriw__title">Травня не существует.<br /><em>А такой сайт для вашего бюро или питомника — может.</em></h2>
+        <p class="kiriw__lead">Я Кирилл, веб-разработчик (KIRIW). Сделал этот концепт, чтобы показать, что сайт ландшафтной компании может не просто «висеть», а продавать: показывать сады, отвечать про наличие, считать стоимость и приводить готовые заявки.</p>
+        <div class="kiriw__grid">
+          <div class="kc"><b>Сайт-портфолио</b><p>Кинематографичная подача объектов, «было / стало», кейсы.</p></div>
+          <div class="kc"><b>Каталог с остатками</b><p>Синхронизация с 1С, МойСклад или Google Таблицей.</p></div>
+          <div class="kc"><b>Оптовый кабинет</b><p>Оптовые цены, минимальные партии, прайс в один клик.</p></div>
+          <div class="kc"><b>Квиз и заявки</b><p>Калькулятор стоимости, лиды в Telegram или amoCRM.</p></div>
+          <div class="kc"><b>SEO под регион</b><p>«Ландшафтный дизайн Екатеринбург», «питомник растений» и т.д.</p></div>
+          <div class="kc"><b>Доработка текущего</b><p>Не обязательно с нуля — можно прокачать ваш сайт.</p></div>
+        </div>
+        <div class="kiriw__cta">
+          <a class="btn btn--dark btn--big" href="https://t.me/KiriwPerih" target="_blank" rel="noopener" data-magnetic><span>Написать в Telegram</span><i class="arr">→</i></a>
+          <button class="btn btn--outline-dark btn--big qr-open" type="button" data-magnetic><span>Показать QR</span></button>
+        </div>
+        <p class="kiriw__fine">@KiriwPerih · kiriw.ru</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ DOCK ============ -->
+  <div class="dock">
+    <button class="dock__hood hood-toggle" type="button" aria-pressed="false">
+      <span class="dock__sw"><i></i></span><span class="dock__lbl">Под капотом</span>
+    </button>
+    <button class="dock__qr qr-open" type="button" aria-label="Показать QR-код и настройки">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></svg>
+    </button>
+  </div>
+
+  <!-- ============ QR MODAL ============ -->
+  <div class="qr" aria-hidden="true" role="dialog" aria-label="QR-код">
+    <div class="qr__card">
+      <p class="eyebrow">Наведите камеру</p>
+      <div class="qr__code"></div>
+      <div class="qr__tabs">
+        <button class="is-active" data-qr="site">Этот сайт</button>
+        <button data-qr="tg">Telegram Кирилла</button>
+      </div>
+      <p class="qr__url"></p>
+      <div class="qr__hood">
+        <button class="qr__hood-btn hood-toggle" type="button" aria-pressed="false">
+          <span class="dock__sw"><i></i></span>
+          <span class="qr__hood-txt"><b>Под капотом</b><small>Показать, как блоки продают</small></span>
+        </button>
+      </div>
+      <button class="qr__close" type="button" aria-label="Закрыть">×</button>
+    </div>
+  </div>
+
+  <!-- ============ LEAD DEMO MODAL ============ -->
+  <div class="leadmodal" aria-hidden="true" role="dialog" aria-label="Как приходит заявка">
+    <div class="leadmodal__inner">
+      <p class="eyebrow">Так заявка приходит владельцу</p>
+      <div class="phone">
+        <div class="phone__top"><span>9:41</span><span class="phone__isl"></span><span class="phone__sig">5G <svg viewBox="0 0 18 12" fill="currentColor" aria-hidden="true"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2" width="3" height="10" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg></span></div>
+        <div class="phone__chat">
+          <div class="phone__head"><i>Т</i><div><b>ТРАВЕНЬ · Заявки</b><small>бот</small></div></div>
+          <div class="msg"></div>
+        </div>
+      </div>
+      <div class="leadmodal__cta">
+        <a class="btn btn--light" href="https://t.me/KiriwPerih" target="_blank" rel="noopener"><span>Хочу так же — к Кириллу</span><i class="arr">→</i></a>
+        <button class="btn btn--ghost leadmodal__close" type="button"><span>Закрыть</span></button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
