@@ -22,13 +22,17 @@ gsap.ticker.add((t) => lenis.raf(t * 1000));
 gsap.ticker.lagSmoothing(0);
 lenis.stop();
 
+function scrollToSection(section, immediate = false) {
+  const offset = section.matches('#calc, #process') ? -20 : 0;
+  lenis.scrollTo(section.id === 'top' ? 0 : section, { offset, duration: 1.6, immediate });
+}
+
 $$('a[href^="#"]').forEach((a) => a.addEventListener('click', (e) => {
-  const id = a.getAttribute('href');
-  const el = id === '#top' ? 0 : $(id);
-  if (el === null) return;
+  const section = document.getElementById(a.hash.slice(1));
+  if (!section) return;
   e.preventDefault();
   closeMenu();
-  lenis.scrollTo(el, { offset: id === '#calc' || id === '#process' ? -20 : 0, duration: 1.6 });
+  scrollToSection(section);
 }));
 
 /* ---------------- toast ---------------- */
@@ -157,6 +161,13 @@ gsap.timeline({ onComplete: () => { loader.remove(); } })
   .add(() => {
     document.body.classList.remove('is-loading');
     lenis.start();
+    // Галерея садов при инициализации добавляет высоту выше целевого раздела.
+    const section = document.getElementById(location.hash.slice(1));
+    if (section) {
+      ScrollTrigger.refresh();
+      lenis.resize();
+      scrollToSection(section, true);
+    }
     hero.start();
     $('.dock').classList.add('on');
   }, '-=0.6')
